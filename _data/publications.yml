@@ -10,6 +10,14 @@
 # figure_caption: one sentence saying what the figure shows.
 # me:          the exact author string to bold. Set once in _config.yml.
 
+- title: "Extreme heat is reshaping when and where we work"
+  authors: "Palma, A., Bareille F., d’Adda, G., Dasgupta, S., De Cian, E., Fei, T., Graff Zivin, J., Granella, F., Johnston, D.W., Krähnert, K., Managi, S., Mazzone, A., Millock, K., Pavanello, F., Robinson, E., Sawada, Y., Shigeoka, H., Sen, S., Yang, S., Zappalà, G., Noy, I."
+  year: forthcoming
+  venue: "Nature Communications"
+  url: ""
+  abstract: >-
+    Heatwaves are becoming a predictable part of the working year. Climate-responsive calendars could help governments, employers and workers coordinate time, mobility and protections so that everyday life can function safely in a hotter world.
+
 - title: "Public finance resilience in the transition towards carbon neutrality: Modelling policy instruments in a global net-zero emissions scenario"
   authors: "Fouré, J., Dellink, R., Lanzi, E., Pavanello, F."
   year: 2027
